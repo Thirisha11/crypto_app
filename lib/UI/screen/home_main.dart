@@ -175,13 +175,9 @@ class _AppSliderAnimationState extends State<AppSliderAnimation>
   void didUpdateWidget(covariant AppSliderAnimation oldWidget) {
     super.didUpdateWidget(oldWidget);
 
-    // Only re-animate if child or direction changes
-    // if (oldWidget.child.key != widget.child.key ||
-    //     oldWidget.fromRight != widget.fromRight) {
     _controller.reset();
     _setupAnimation();
     _controller.forward();
-    // }
   }
 
   @override
